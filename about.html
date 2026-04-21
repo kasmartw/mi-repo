@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Haven Bookstore - About Us</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top-header">
+      <div class="logo-area">
+        <a href="index.html" class="logo-text">Book Haven Bookstore</a>
+      </div>
+
+      <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="bookclub.html">Book Club & Events</a>
+      </nav>
+    </header>
+
+    <main class="main-wrap">
+      <section class="about-section">
+        <h1>About Book Haven Bookstore</h1>
+        <p>
+          Book Haven Bookstore is a welcoming independent bookstore dedicated to
+          connecting readers with stories they will love. We offer a carefully
+          selected collection of fiction, nonfiction, children's books, and
+          special order titles. Our goal is to create a warm and inspiring space
+          where the local community can discover new authors, attend events, and
+          enjoy the experience of reading.
+        </p>
+      </section>
+
+      <section class="hours-section">
+        <h2>Business Hours</h2>
+        <table>
+          <tr>
+            <th>Day</th>
+            <th>Hours</th>
+          </tr>
+          <tr>
+            <td>Monday - Friday</td>
+            <td>9:00 AM - 7:00 PM</td>
+          </tr>
+          <tr>
+            <td>Saturday</td>
+            <td>10:00 AM - 6:00 PM</td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>11:00 AM - 4:00 PM</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="form-section">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your Name" required />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Your Email" required />
+
+          <label for="phone">Phone Number</label>
+          <input type="text" id="phone" placeholder="Your Phone Number" />
+
+          <label for="message">Feedback/Order Information</label>
+          <textarea
+            id="message"
+            placeholder="Your Feedback/Custom Order Information"
+            required
+          ></textarea>
+
+          <div class="check-line">
+            <input type="checkbox" id="customOrder" />
+            <label for="customOrder">Custom Order</label>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit">Submit</button>
+            <button type="button" onclick="clearForm()">Clear Form</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="subscribe-box">
+          <h3>Sign up for our Newsletter</h3>
+          <input type="email" id="subscribeEmail" placeholder="Your email" />
+          <button onclick="subscribeUser()">Subscribe</button>
+        </div>
+
+        <div class="socials">
+          <span>fb</span>
+          <span>ig</span>
+          <span>x</span>
+          <span>yt</span>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="bookclub.html">Book Club & Events</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
